@@ -69,10 +69,20 @@
       "last_seen": "2026-12-11T21:34:22.841142+09:00"
     },
     "Coinbase": {
-      "article_count": 330,
-      "as_main_count": 176,
+      "article_count": 332,
+      "as_main_count": 178,
       "as_related_count": 154,
       "recent_articles": [
+        {
+          "title": "コインベースのステーキングは「証券に該当せず」、米州の行政審理局が判断",
+          "link": "https://coinpost.jp/?p=751932",
+          "pub_date": "2026-12-12T16:00:41+09:00"
+        },
+        {
+          "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
+          "link": "https://coinpost.jp/?p=751946",
+          "pub_date": "2026-12-12T21:00:55+09:00"
+        },
         {
           "title": "市場がビットコインの量子・AIリスクに過剰反応＝ストラテジーとストライブ指摘",
           "link": "https://coinpost.jp/?p=751656",
@@ -87,20 +97,10 @@
           "title": "Google、ビットコインの鍵解読に量子コンピューター13台と試算──現時点で実機なし、業界の反応は",
           "link": "https://www.nadanews.com/396056/",
           "pub_date": "2026-12-11T19:17:05+09:00"
-        },
-        {
-          "title": "ソラナ財団、耐量子対応のワーキンググループ設立。マスターカードやサークルなど参加",
-          "link": "https://www.neweconomy.jp/posts/633925",
-          "pub_date": "2026-12-10T16:23:35+09:00"
-        },
-        {
-          "title": "米ブロックチェーン協会と83組織、耐量子対応計画の策定・公表へ、コインベースやリップルなど",
-          "link": "https://www.neweconomy.jp/posts/633927",
-          "pub_date": "2026-12-10T16:25:33+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:04.888620+09:00",
-      "last_seen": "2026-12-11T21:38:20.277440+09:00"
+      "last_seen": "2026-12-12T21:46:03.429912+09:00"
     },
     "Strategy": {
       "article_count": 95,
@@ -137,10 +137,20 @@
       "last_seen": "2026-12-11T21:40:52.534754+09:00"
     },
     "BlackRock": {
-      "article_count": 170,
-      "as_main_count": 67,
-      "as_related_count": 103,
+      "article_count": 172,
+      "as_main_count": 68,
+      "as_related_count": 104,
       "recent_articles": [
+        {
+          "title": "ゴールドマン・サックス、運用会社買収後にビットコイン収益型ETFの申請を取り下げ",
+          "link": "https://coinpost.jp/?p=751881",
+          "pub_date": "2026-12-12T05:55:14+09:00"
+        },
+        {
+          "title": "ビットコイン、2018年以来で最悪の第4四半期へ──先物清算約140億ドル、ETF流出約70億ドル【価格分析】",
+          "link": "https://www.nadanews.com/396134/",
+          "pub_date": "2026-12-12T10:30:00+09:00"
+        },
         {
           "title": "市場がビットコインの量子・AIリスクに過剰反応＝ストラテジーとストライブ指摘",
           "link": "https://coinpost.jp/?p=751656",
@@ -155,26 +165,26 @@
           "title": "ブラックロックなど9社、ビットコイン開発者らの耐量子対応計画を支持",
           "link": "https://www.neweconomy.jp/posts/633426",
           "pub_date": "2026-12-08T15:46:15+09:00"
-        },
-        {
-          "title": "ブラックロックなど9社、ビットコイン開発者の量子コンピュータ対策計画を支持",
-          "link": "https://coinpost.jp/?p=751026",
-          "pub_date": "2026-12-08T06:30:02+09:00"
-        },
-        {
-          "title": "ビットコイン4.6万ドル台、暗号技術への警戒残るなか急落から持ち直す",
-          "link": "https://www.nadanews.com/394834/",
-          "pub_date": "2026-12-07T07:28:39+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:04.888620+09:00",
-      "last_seen": "2026-12-11T21:38:20.277440+09:00"
+      "last_seen": "2026-12-12T21:49:47.073441+09:00"
     },
     "Fidelity": {
-      "article_count": 55,
+      "article_count": 57,
       "as_main_count": 12,
-      "as_related_count": 43,
+      "as_related_count": 45,
       "recent_articles": [
+        {
+          "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
+          "link": "https://coinpost.jp/?p=751946",
+          "pub_date": "2026-12-12T21:00:55+09:00"
+        },
+        {
+          "title": "ビットコイン、2018年以来で最悪の第4四半期へ──先物清算約140億ドル、ETF流出約70億ドル【価格分析】",
+          "link": "https://www.nadanews.com/396134/",
+          "pub_date": "2026-12-12T10:30:00+09:00"
+        },
         {
           "title": "市場がビットコインの量子・AIリスクに過剰反応＝ストラテジーとストライブ指摘",
           "link": "https://coinpost.jp/?p=751656",
@@ -189,20 +199,10 @@
           "title": "ブラックロックなど9社、ビットコイン開発者の量子コンピュータ対策計画を支持",
           "link": "https://coinpost.jp/?p=751026",
           "pub_date": "2026-12-08T06:30:02+09:00"
-        },
-        {
-          "title": "米フィデリティ、NEARとハイパーリキッドの現物ETFをSECに申請",
-          "link": "https://coinpost.jp/?p=750874",
-          "pub_date": "2026-12-05T13:25:25+09:00"
-        },
-        {
-          "title": "フィデリティがハイパーリキッド信託設立、HYPE現物ETFの前段階か",
-          "link": "https://coinpost.jp/?p=750228",
-          "pub_date": "2026-12-02T09:30:58+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:04.888620+09:00",
-      "last_seen": "2026-12-11T21:38:20.277440+09:00"
+      "last_seen": "2026-12-12T21:45:29.064030+09:00"
     },
     "Ripple": {
       "article_count": 111,
@@ -273,10 +273,15 @@
       "last_seen": "2026-12-09T17:16:27.729946+09:00"
     },
     "Mastercard": {
-      "article_count": 43,
+      "article_count": 44,
       "as_main_count": 15,
-      "as_related_count": 28,
+      "as_related_count": 29,
       "recent_articles": [
+        {
+          "title": "メタマスク、耐量子化へ──利用者の操作を変えずに移行",
+          "link": "https://www.nadanews.com/396142/",
+          "pub_date": "2026-12-12T11:00:00+09:00"
+        },
         {
           "title": "ソラナ財団、耐量子対応のワーキンググループ設立。マスターカードやサークルなど参加",
           "link": "https://www.neweconomy.jp/posts/633925",
@@ -296,15 +301,10 @@
           "title": "メタマスクの決済カード、日本で提供開始",
           "link": "https://www.nadanews.com/392991/",
           "pub_date": "2026-11-26T13:00:00+09:00"
-        },
-        {
-          "title": "米国の国法銀行初のステーブルコイン「SoFiUSD」、Polygonに対応",
-          "link": "https://www.nadanews.com/391289/",
-          "pub_date": "2026-11-13T21:05:00+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:06.153632+09:00",
-      "last_seen": "2026-12-10T20:56:23.587594+09:00"
+      "last_seen": "2026-12-12T21:43:48.547895+09:00"
     },
     "Grayscale": {
       "article_count": 38,
@@ -341,10 +341,15 @@
       "last_seen": "2026-11-30T13:49:33.136782+09:00"
     },
     "JPMorgan": {
-      "article_count": 84,
-      "as_main_count": 39,
+      "article_count": 85,
+      "as_main_count": 40,
       "as_related_count": 45,
       "recent_articles": [
+        {
+          "title": "ビットコインの採掘収益、計算能力単位で過去最低に＝グラスノード",
+          "link": "https://coinpost.jp/?p=751876",
+          "pub_date": "2026-12-12T09:50:59+09:00"
+        },
         {
           "title": "私たちの預金が「トークン」になると何が変わる？──みんなの銀行に聞いた",
           "link": "https://www.nadanews.com/395421/",
@@ -364,15 +369,10 @@
           "title": "米Strategyの企業価値、保有BTC時価比で過去最低とJPモルガン＝The Block",
           "link": "https://www.nadanews.com/393263/",
           "pub_date": "2026-11-27T19:30:00+09:00"
-        },
-        {
-          "title": "ストラテジー企業価値が保有ビットコイン比で過去最低、投げ売りの局面か＝JPモルガン",
-          "link": "https://coinpost.jp/?p=749660",
-          "pub_date": "2026-11-27T06:00:18+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:07.510251+09:00",
-      "last_seen": "2026-12-09T17:16:10.925421+09:00"
+      "last_seen": "2026-12-12T21:47:29.166237+09:00"
     },
     "Uniswap": {
       "article_count": 45,
@@ -477,10 +477,25 @@
       "last_seen": "2026-12-11T21:36:21.563190+09:00"
     },
     "Binance": {
-      "article_count": 328,
-      "as_main_count": 234,
-      "as_related_count": 94,
+      "article_count": 331,
+      "as_main_count": 236,
+      "as_related_count": 95,
       "recent_articles": [
+        {
+          "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
+          "link": "https://coinpost.jp/?p=751946",
+          "pub_date": "2026-12-12T21:00:55+09:00"
+        },
+        {
+          "title": "ビットコイン、2018年以来で最悪の第4四半期へ──先物清算約140億ドル、ETF流出約70億ドル【価格分析】",
+          "link": "https://www.nadanews.com/396134/",
+          "pub_date": "2026-12-12T10:30:00+09:00"
+        },
+        {
+          "title": "暗号資産のハッキング被害、前年比3.3倍の約1.4兆円＝調査",
+          "link": "https://www.nadanews.com/396152/",
+          "pub_date": "2026-12-12T14:15:00+09:00"
+        },
         {
           "title": "市場がビットコインの量子・AIリスクに過剰反応＝ストラテジーとストライブ指摘",
           "link": "https://coinpost.jp/?p=751656",
@@ -490,25 +505,10 @@
           "title": "ソラナ財団、耐量子対応のワーキンググループ設立。マスターカードやサークルなど参加",
           "link": "https://www.neweconomy.jp/posts/633925",
           "pub_date": "2026-12-10T16:23:35+09:00"
-        },
-        {
-          "title": "FATF、バイナンス事件受け仮想通貨規制の重点調査へ",
-          "link": "https://coinpost.jp/?p=751565",
-          "pub_date": "2026-12-10T14:00:15+09:00"
-        },
-        {
-          "title": "バイナンスリサーチ、量子脅威は切迫せず ビットコイン公開鍵露出は35.4％",
-          "link": "https://coinpost.jp/?p=751540",
-          "pub_date": "2026-12-10T15:00:17+09:00"
-        },
-        {
-          "title": "ソラナ、耐量子作業部会を発足──Google Cloud、マスターカード、主要取引所が参加",
-          "link": "https://www.nadanews.com/395721/",
-          "pub_date": "2026-12-10T15:30:00+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:13.718679+09:00",
-      "last_seen": "2026-12-11T21:38:20.277440+09:00"
+      "last_seen": "2026-12-12T21:45:29.064030+09:00"
     },
     "Tether": {
       "article_count": 112,
@@ -545,10 +545,15 @@
       "last_seen": "2026-12-10T20:56:23.587594+09:00"
     },
     "Robinhood": {
-      "article_count": 108,
+      "article_count": 109,
       "as_main_count": 38,
-      "as_related_count": 70,
+      "as_related_count": 71,
       "recent_articles": [
+        {
+          "title": "ビットコイン急落、予測市場は過去最高──米若者、住宅難とAI不安で投機か＝調査",
+          "link": "https://www.nadanews.com/396145/",
+          "pub_date": "2026-12-12T12:00:00+09:00"
+        },
         {
           "title": "株式トークンと現物株の交換可能に、ロビンフッド",
           "link": "https://www.nadanews.com/394164/",
@@ -568,55 +573,55 @@
           "title": "エヌビディアなど67社不参加も、OKXICEがトークン化株式の取引サービスを開始",
           "link": "https://coinpost.jp/?p=749188",
           "pub_date": "2026-11-24T10:05:27+09:00"
-        },
-        {
-          "title": "ロビンフッド、運用者が銘柄を選ぶETF連動トークンを米国外向けに初提供",
-          "link": "https://coinpost.jp/?p=749154",
-          "pub_date": "2026-11-24T11:30:29+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:23.529514+09:00",
-      "last_seen": "2026-12-03T03:50:40.940537+09:00"
+      "last_seen": "2026-12-12T21:43:31.844391+09:00"
     },
     "SEC": {
-      "article_count": 273,
-      "as_main_count": 77,
-      "as_related_count": 196,
+      "article_count": 277,
+      "as_main_count": 78,
+      "as_related_count": 199,
       "recent_articles": [
+        {
+          "title": "ゴールドマン・サックス、運用会社買収後にビットコイン収益型ETFの申請を取り下げ",
+          "link": "https://coinpost.jp/?p=751881",
+          "pub_date": "2026-12-12T05:55:14+09:00"
+        },
+        {
+          "title": "SBI、XRP保有企業エバーノースへの出資で含み損が約178億円に上る",
+          "link": "https://coinpost.jp/?p=751889",
+          "pub_date": "2026-12-12T07:10:10+09:00"
+        },
+        {
+          "title": "コインベースのステーキングは「証券に該当せず」、米州の行政審理局が判断",
+          "link": "https://coinpost.jp/?p=751932",
+          "pub_date": "2026-12-12T16:00:41+09:00"
+        },
+        {
+          "title": "ゴールドマン・サックス、ビットコイン関連ETFの申請取り下げを要請",
+          "link": "https://www.nadanews.com/396165/",
+          "pub_date": "2026-12-12T17:00:00+09:00"
+        },
         {
           "title": "米下院金融サービス委員長に88歳の民主党議員、仮想通貨政策も主導へ",
           "link": "https://coinpost.jp/?p=751657",
           "pub_date": "2026-12-11T07:25:50+09:00"
-        },
-        {
-          "title": "メタプラネット傘下スーパープラネット、9週連続でビットコイン追加購入",
-          "link": "https://coinpost.jp/?p=751681",
-          "pub_date": "2026-12-11T10:15:54+09:00"
-        },
-        {
-          "title": "メタプラネットがビットコイン売却を示唆──米子会社は9週連続で購入開示",
-          "link": "https://www.nadanews.com/395987/",
-          "pub_date": "2026-12-11T12:30:00+09:00"
-        },
-        {
-          "title": "米SEC、証券会社の暗号資産取り扱いで規則案、自己資本・顧客保護要件を明確化へ",
-          "link": "https://www.neweconomy.jp/posts/633720",
-          "pub_date": "2026-12-09T13:14:46+09:00"
-        },
-        {
-          "title": "米アイオニック、2991BTCを全売却 ビットコイン採掘から撤退へ",
-          "link": "https://coinpost.jp/?p=751137",
-          "pub_date": "2026-12-08T23:00:38+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:26.941210+09:00",
-      "last_seen": "2026-12-11T21:38:37.536614+09:00"
+      "last_seen": "2026-12-12T21:49:47.073441+09:00"
     },
     "Upbit": {
-      "article_count": 29,
+      "article_count": 30,
       "as_main_count": 12,
-      "as_related_count": 17,
+      "as_related_count": 18,
       "recent_articles": [
+        {
+          "title": "量子リスクへの懸念で、ビットコイン供給量の3％超が新アドレスへ移動",
+          "link": "https://coinpost.jp/?p=751946",
+          "pub_date": "2026-12-12T21:00:55+09:00"
+        },
         {
           "title": "アップビット、ビットコインを新たなコールドウォレットに移管。暗号技術の変化に備え",
           "link": "https://www.neweconomy.jp/posts/634190",
@@ -636,15 +641,10 @@
           "title": "韓国公取委、ネイバーによる暗号資産取引所Upbit買収計画に懸念＝報道",
           "link": "https://www.nadanews.com/391501/",
           "pub_date": "2026-11-15T22:00:00+09:00"
-        },
-        {
-          "title": "韓国取引所ゴパックス（GOPAX）、ハッキング脅迫メールで入出金・売買を停止 攻撃は未発生",
-          "link": "https://coinpost.jp/?p=746949",
-          "pub_date": "2026-11-07T11:10:44+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:30.546413+09:00",
-      "last_seen": "2026-12-11T21:41:43.043043+09:00"
+      "last_seen": "2026-12-12T21:45:29.064030+09:00"
     },
     "Bithumb": {
       "article_count": 11,
@@ -715,10 +715,15 @@
       "last_seen": "2026-12-11T21:41:26.244651+09:00"
     },
     "Bybit": {
-      "article_count": 40,
+      "article_count": 41,
       "as_main_count": 9,
-      "as_related_count": 31,
+      "as_related_count": 32,
       "recent_articles": [
+        {
+          "title": "ビットコイン、2018年以来で最悪の第4四半期へ──先物清算約140億ドル、ETF流出約70億ドル【価格分析】",
+          "link": "https://www.nadanews.com/396134/",
+          "pub_date": "2026-12-12T10:30:00+09:00"
+        },
         {
           "title": "Bybit、約2330億円流出の調査報告書完全版を非公開へ＝CoinDesk",
           "link": "https://www.nadanews.com/393482/",
@@ -738,49 +743,44 @@
           "title": "ビットコイン下落基調を強める、ハイテク株急落とバイナンスの史上最大ハッキング事件に見舞われ（仮想通貨市場レポート 11/2 号）",
           "link": "https://www.neweconomy.jp/features/sbivct/623086",
           "pub_date": "2026-11-02T17:44:44+09:00"
-        },
-        {
-          "title": "FBI、バイナンスの1兆円流出は北朝鮮の犯行と認定",
-          "link": "https://www.nadanews.com/389075/",
-          "pub_date": "2026-11-01T11:00:00+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:31.154591+09:00",
-      "last_seen": "2026-11-30T13:50:41.372886+09:00"
+      "last_seen": "2026-12-12T21:44:04.991620+09:00"
     },
     "Solana": {
-      "article_count": 277,
-      "as_main_count": 136,
-      "as_related_count": 141,
+      "article_count": 281,
+      "as_main_count": 139,
+      "as_related_count": 142,
       "recent_articles": [
+        {
+          "title": "メタマスク、AIと量子から資産を守る暗号技術へ移行方針 利用者の使い方は変えず",
+          "link": "https://coinpost.jp/?p=751877",
+          "pub_date": "2026-12-12T07:30:02+09:00"
+        },
+        {
+          "title": "ジーキャッシュ、量子コンピュータ対策の新アドレスをテストネットで稼働",
+          "link": "https://coinpost.jp/?p=751909",
+          "pub_date": "2026-12-12T08:10:40+09:00"
+        },
+        {
+          "title": "ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏",
+          "link": "https://coinpost.jp/?p=751928",
+          "pub_date": "2026-12-12T11:25:36+09:00"
+        },
+        {
+          "title": "メタマスク、耐量子化へ──利用者の操作を変えずに移行",
+          "link": "https://www.nadanews.com/396142/",
+          "pub_date": "2026-12-12T11:00:00+09:00"
+        },
         {
           "title": "ソラナ財団、耐量子対応のワーキンググループ設立。マスターカードやサークルなど参加",
           "link": "https://www.neweconomy.jp/posts/633925",
           "pub_date": "2026-12-10T16:23:35+09:00"
-        },
-        {
-          "title": "ビットワイズCIO、暗号脆弱性に「最良の展開」 移行完了なら最高値も",
-          "link": "https://coinpost.jp/?p=751454",
-          "pub_date": "2026-12-10T10:00:44+09:00"
-        },
-        {
-          "title": "ソラナ、耐量子作業部会を発足──Google Cloud、マスターカード、主要取引所が参加",
-          "link": "https://www.nadanews.com/395721/",
-          "pub_date": "2026-12-10T15:30:00+09:00"
-        },
-        {
-          "title": "18の暗号資産ネットワークが量子移行の時期を設定──Zcashが先陣を切る",
-          "link": "https://www.nadanews.com/395751/",
-          "pub_date": "2026-12-10T17:18:37+09:00"
-        },
-        {
-          "title": "私たちの預金が「トークン」になると何が変わる？──みんなの銀行に聞いた",
-          "link": "https://www.nadanews.com/395421/",
-          "pub_date": "2026-12-09T12:14:44+09:00"
         }
       ],
       "first_seen": "2026-07-24T16:16:31.772049+09:00",
-      "last_seen": "2026-12-10T20:56:23.587594+09:00"
+      "last_seen": "2026-12-12T21:48:20.886351+09:00"
     },
     "ARK Invest": {
       "article_count": 12,
@@ -2274,10 +2274,15 @@
       "last_seen": "2026-09-30T11:41:43.937602+09:00"
     },
     "OKX": {
-      "article_count": 27,
+      "article_count": 28,
       "as_main_count": 11,
-      "as_related_count": 16,
+      "as_related_count": 17,
       "recent_articles": [
+        {
+          "title": "ビットコイン、2018年以来で最悪の第4四半期へ──先物清算約140億ドル、ETF流出約70億ドル【価格分析】",
+          "link": "https://www.nadanews.com/396134/",
+          "pub_date": "2026-12-12T10:30:00+09:00"
+        },
         {
           "title": "ソラナ財団、耐量子対応のワーキンググループ設立。マスターカードやサークルなど参加",
           "link": "https://www.neweconomy.jp/posts/633925",
@@ -2297,15 +2302,10 @@
           "title": "OKX・ICEのトークン化株式取引計画、マグニフィセント7全社が異議。計67社に",
           "link": "https://www.neweconomy.jp/posts/625621",
           "pub_date": "2026-11-10T19:06:57+09:00"
-        },
-        {
-          "title": "ニューヨーク証券取引所、トークン化株式の決済にアバランチ採用へ",
-          "link": "https://www.nadanews.com/390597/",
-          "pub_date": "2026-11-10T12:01:59+09:00"
         }
       ],
       "first_seen": "2026-07-26T10:27:01.508813+09:00",
-      "last_seen": "2026-12-10T20:56:23.587594+09:00"
+      "last_seen": "2026-12-12T21:44:04.991620+09:00"
     },
     "MEXC": {
       "article_count": 14,
@@ -2718,10 +2718,15 @@
       "last_seen": "2026-10-01T11:48:45.854891+09:00"
     },
     "Polymarket": {
-      "article_count": 138,
-      "as_main_count": 62,
+      "article_count": 139,
+      "as_main_count": 63,
       "as_related_count": 76,
       "recent_articles": [
+        {
+          "title": "ビットコイン急落、予測市場は過去最高──米若者、住宅難とAI不安で投機か＝調査",
+          "link": "https://www.nadanews.com/396145/",
+          "pub_date": "2026-12-12T12:00:00+09:00"
+        },
         {
           "title": "シンガポール取引所、予測市場参入へ アジア初の規制下市場目指す＝報道",
           "link": "https://coinpost.jp/?p=751319",
@@ -2741,15 +2746,10 @@
           "title": "XRP、11月として過去最大の下落率へ──リップルCEOは大型IPOの影響を指摘／ステーブルコイン市場、年初来3.3兆円減【週末に読みたい厳選5本_相場編】",
           "link": "https://www.nadanews.com/393316/",
           "pub_date": "2026-11-28T07:00:00+09:00"
-        },
-        {
-          "title": "エヌビディア製AI半導体レンタル価格の予測市場、ポリマーケットが2028年分まで開設",
-          "link": "https://coinpost.jp/?p=749670",
-          "pub_date": "2026-11-27T08:00:48+09:00"
         }
       ],
       "first_seen": "2026-07-26T10:27:31.192786+09:00",
-      "last_seen": "2026-12-09T17:17:01.956424+09:00"
+      "last_seen": "2026-12-12T21:43:31.844391+09:00"
     },
     "Robinhood Chain": {
       "article_count": 17,
@@ -8173,10 +8173,15 @@
       "last_seen": "2026-07-29T10:24:08.571172+09:00"
     },
     "Ethereum Foundation": {
-      "article_count": 63,
-      "as_main_count": 40,
+      "article_count": 64,
+      "as_main_count": 41,
       "as_related_count": 23,
       "recent_articles": [
+        {
+          "title": "メタマスク、AIと量子から資産を守る暗号技術へ移行方針 利用者の使い方は変えず",
+          "link": "https://coinpost.jp/?p=751877",
+          "pub_date": "2026-12-12T07:30:02+09:00"
+        },
         {
           "title": "「イーサリアム本体は安全、一部アプリは暗号を強化可能」＝IoTeX共同創業者",
           "link": "https://coinpost.jp/?p=751453",
@@ -8196,15 +8201,10 @@
           "title": "18の暗号資産ネットワークが量子移行の時期を設定──Zcashが先陣を切る",
           "link": "https://www.nadanews.com/395751/",
           "pub_date": "2026-12-10T17:18:37+09:00"
-        },
-        {
-          "title": "イーサリアムの耐量子化、送金署名データは現行の約87倍",
-          "link": "https://www.nadanews.com/395788/",
-          "pub_date": "2026-12-10T20:40:44+09:00"
         }
       ],
       "first_seen": "2026-07-29T10:22:15.025551+09:00",
-      "last_seen": "2026-12-10T20:53:52.035742+09:00"
+      "last_seen": "2026-12-12T21:48:20.886351+09:00"
     },
     "Arbitrum": {
       "article_count": 26,
@@ -13951,10 +13951,15 @@
       "last_seen": "2026-09-02T10:40:43.280288+09:00"
     },
     "ConsenSys": {
-      "article_count": 10,
+      "article_count": 11,
       "as_main_count": 7,
-      "as_related_count": 3,
+      "as_related_count": 4,
       "recent_articles": [
+        {
+          "title": "メタマスク、AIと量子から資産を守る暗号技術へ移行方針 利用者の使い方は変えず",
+          "link": "https://coinpost.jp/?p=751877",
+          "pub_date": "2026-12-12T07:30:02+09:00"
+        },
         {
           "title": "コンセンシス、金融機関向け相互運用製品を提供開始。ブリッジ不要で台帳間取引に対応",
           "link": "https://www.neweconomy.jp/posts/623730",
@@ -13974,15 +13979,10 @@
           "title": "メタマスク、投資・ロマンス詐欺の兆候を送金前に警告する新機能を提供開始",
           "link": "https://www.neweconomy.jp/posts/608142",
           "pub_date": "2026-09-15T17:12:01+09:00"
-        },
-        {
-          "title": "【9/10話題】コンセンシスがメタマスクと機関向け事業の2社に分離へ、バイデン息子のミームコイン「LAPTOP」がローンチ直後に価格急騰も大幅下落など",
-          "link": "https://www.neweconomy.jp/posts/606944",
-          "pub_date": "2026-09-10T21:06:09+09:00"
         }
       ],
       "first_seen": "2026-07-31T10:32:47.391546+09:00",
-      "last_seen": "2026-11-05T13:05:16.132048+09:00"
+      "last_seen": "2026-12-12T21:48:20.886351+09:00"
     },
     "カントンネットワーク": {
       "article_count": 6,
@@ -18809,10 +18809,15 @@
       "last_seen": "2026-09-16T11:01:01.089856+09:00"
     },
     "SBI": {
-      "article_count": 105,
-      "as_main_count": 46,
+      "article_count": 106,
+      "as_main_count": 47,
       "as_related_count": 59,
       "recent_articles": [
+        {
+          "title": "SBI、XRP保有企業エバーノースへの出資で含み損が約178億円に上る",
+          "link": "https://coinpost.jp/?p=751889",
+          "pub_date": "2026-12-12T07:10:10+09:00"
+        },
         {
           "title": "【12/11話題】USDC決済サービス「Coincheck Pay」提供開始、クリアストリートがNYSE関連のトークン化株式基盤で清算業者になど（音声ニュース）",
           "link": "https://www.neweconomy.jp/posts/634255",
@@ -18832,15 +18837,10 @@
           "title": "【12/4話題】JPYCの償還上限1回100万円に、米テック大手の耐量子暗号移行要請の懸念でBTC価格急落、主要チェーンも対応方針公表など（音声ニュース）",
           "link": "https://www.neweconomy.jp/posts/632705",
           "pub_date": "2026-12-04T22:00:29+09:00"
-        },
-        {
-          "title": "米フィデリティ、NEARとハイパーリキッドの現物ETFをSECに申請",
-          "link": "https://coinpost.jp/?p=750874",
-          "pub_date": "2026-12-05T13:25:25+09:00"
         }
       ],
       "first_seen": "2026-08-05T10:21:54.809606+09:00",
-      "last_seen": "2026-12-11T21:39:45.399975+09:00"
+      "last_seen": "2026-12-12T21:48:38.210947+09:00"
     },
     "野村": {
       "article_count": 1,
@@ -19430,10 +19430,15 @@
       "last_seen": "2026-08-05T10:23:30.770370+09:00"
     },
     "ソニー": {
-      "article_count": 21,
+      "article_count": 22,
       "as_main_count": 7,
-      "as_related_count": 14,
+      "as_related_count": 15,
       "recent_articles": [
+        {
+          "title": "ビットコイン、3万ドル台前半まで下落の可能性＝SkyBridge創業者スカラムチ氏",
+          "link": "https://coinpost.jp/?p=751928",
+          "pub_date": "2026-12-12T11:25:36+09:00"
+        },
         {
           "title": "NYSE系トークン化株式市場、清算にClear Street選定 アバランチ活用",
           "link": "https://coinpost.jp/?p=751810",
@@ -19453,15 +19458,10 @@
           "title": "金・銀・プラチナの次は何か 三井物産が見る実物資産トークン化の条件",
           "link": "https://coinpost.jp/?p=743542",
           "pub_date": "2026-11-17T17:00:26+09:00"
-        },
-        {
-          "title": "楽天証券、最大1125万口座の情報流出か──年収や資産額も",
-          "link": "https://www.nadanews.com/391797/",
-          "pub_date": "2026-11-18T09:02:22+09:00"
         }
       ],
       "first_seen": "2026-08-05T10:23:30.770370+09:00",
-      "last_seen": "2026-12-11T21:35:13.439536+09:00"
+      "last_seen": "2026-12-12T21:46:54.953256+09:00"
     },
     "日本アジア投資": {
       "article_count": 1,
